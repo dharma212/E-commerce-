@@ -1,0 +1,134 @@
+body {
+  font-family: Poppins, sans-serif;
+  background: #f1f3f6;
+  margin: 0;
+}
+
+/* MAIN WRAPPER */
+.page {
+  display: flex;
+  width: 96%;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+/* LEFT SIDE IMAGES PANEL */
+.left-panel {
+  width: 40%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.thumbnail-list {
+  width: 80px;
+  float: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.thumbnail-list img {
+  width: 70px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.main-img {
+  margin-left: 100px;
+}
+.main-img img {
+  width: 99%;
+  height: 400px;
+  border-radius: 8px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  flex: 1;
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.right-panel h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.rating {
+  margin-top: 8px;
+  color: #388e3c;
+  font-weight: 600;
+}
+
+.price-box {
+  margin-top: 15px;
+}
+.price-box h2 {
+  font-size: 28px;
+  margin: 0;
+}
+.price-box span {
+  margin-left: 10px;
+  color: #777;
+  text-decoration: line-through;
+}
+.off-tag {
+  color: #388e3c;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+.secure {
+  margin-top: 10px;
+  color: #111;
+  font-size: 14px;
+}
+
+/* OFFERS SECTION */
+.offers {
+  margin-top: 25px;
+}
+.offers h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.offers div {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* BUY SECTION */
+.buy-section {
+  margin-top: 25px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.buy-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+.buttons button {
+  padding: 15px 25px;
+  border: none;
+  font-size: 17px;
+  font-weight: 600;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 50px;
+  margin-top: 100px;
+}
+.btn-cart { background: #ff9f00; }
+.btn-buy { background: #fb641b; }

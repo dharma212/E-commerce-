@@ -1,0 +1,136 @@
+.step-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background: #fff;
+    margin-bottom: 18px;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.step-disabled {
+    opacity: 0.7;
+}
+
+.step-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.step-number {
+    height: 26px;
+    width: 26px;
+    border-radius: 50%;
+    border: 2px solid #2874f0;
+    color: #2874f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.step-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.step-content {
+    padding: 15px 0 0 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Payment Option Row */
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: 0.2s ease;
+    cursor: pointer;
+    background: #fafafa;
+}
+
+.payment-option:hover {
+    background: #f1f1f1;
+    border-color: #2874f0;
+}
+
+.payment-option input[type="radio"] {
+    transform: scale(1.2);
+}
+
+/* Continue Button */
+.step-card .pay-now {
+    margin-top: 15px;
+    width: 220px;
+    padding: 12px;
+    background: #ffe11b;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f6;
+    margin: 0;
+    padding: 0;
+}
+
+.product-box {
+    width: 350px;
+    background: #fff;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.product-img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.product-title {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 16px;
+}
+
+.off {
+    color: green;
+    font-size: 16px;
+}
+
+.buy-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #fb641b;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}

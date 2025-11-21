@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f3f6;
+}
+
+/* Sticky Header */
+.checkout-header {
+    background: #2874f0;
+    padding: 12px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.shopease-logo {
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+}
+
+.shop {
+    color: #fff;
+}
+
+.ease {
+    color: #ffe11b;
+}
+
+/* Page Layout */
+.payment-page-container {
+    width: 50%;
+    margin: 40px auto;
+}
+
+/* Payment Card */
+.step-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background: #fff;
+    padding: 18px;
+}
+
+.step-header {
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.step-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1d1d1d;
+}
+
+/* Payment List */
+.step-content {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #cfcfcf;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #fafafa;
+    font-size: 15px;
+    transition: 0.25s ease-in-out;
+}
+
+.payment-option img {
+    width: 26px;
+}
+
+.payment-option:hover {
+    background: #eef4ff;
+    border-color: #2874f0;
+}
+
+/* Highlight selected WITHOUT JS */
+.payment-option input[type="radio"]:checked+label {
+    font-weight: bold;
+    color: #2874f0;
+}
+
+/* Pay Button */
+.pay-now {
+    margin-top: 20px;
+    padding: 14px;
+    width: 35%;
+    background: #fb641b;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    margin-left: 200px;
+}
+
+.pay-now:hover {
+    background: #e65c15;
+}
+
+/* --- Footer --- */
+.footer {
+    background: #172337;
+    /* Dark blue/grey background */
+    color: #e0e0e0;
+    padding: 40px 50px 20px;
+    border-top: 4px solid var(--primary-color);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-section h4 {
+    color: var(--white);
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.footer-section a,
+.footer-section p {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #b0b0b0;
+    transition: color 0.2s;
+}
+
+.footer-section a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid #3c4a5f;
+    font-size: 13px;
+    color: #b0b0b0;
+}

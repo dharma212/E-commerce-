@@ -1,0 +1,75 @@
+body {
+    font-family: Arial;
+    background: #f1f5ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background: #fff;
+    width: 420px;
+    padding: 28px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+    animation: pop 0.4s;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.tick {
+    font-size: 70px;
+    color: #1dbf4c;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: gray;
+    margin-bottom: 25px;
+}
+
+.details {
+    text-align: left;
+    background: #f7faff;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    line-height: 23px;
+    border: 1px solid #d8e4ff;
+}
+
+.btn {
+    margin-top: 28px;
+    background: #2874f0;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #0f5edd;
+}

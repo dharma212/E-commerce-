@@ -1,0 +1,710 @@
+/* --- Global Reset & Variables --- */
+:root {
+    --primary-color: #2874f0;
+    --secondary-color: #ffe11b;
+    --white: #ffffff;
+    --text-dark: #333333;
+    --text-light: #666666;
+    --bg-light: #f1f3f6;
+    --border-light: #e0e0e0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* --- Accessibility/Modal Setup --- */
+.modal-toggle {
+    display: none;
+}
+
+.product-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s, visibility 0.3s;
+    z-index: 50;
+}
+
+.modal-toggle:checked + .product-modal {
+    visibility: visible;
+    opacity: 1;
+}
+
+.modal-content-box {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    position: relative;
+    max-width: 900px;
+    width: 90%;
+    transform: scale(0.8);
+    transition: transform 0.3s ease-out;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-toggle:checked + .product-modal .modal-content-box {
+    transform: scale(1);
+}
+
+.close-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 30px;
+    color: var(--text-dark);
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-button:hover {
+    color: red;
+}
+
+.modal-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+    text-align: left;
+}
+
+.modal-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.modal-product-info h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+    color: var(--primary-color);
+}
+
+.modal-product-info .rating {
+    margin-bottom: 10px;
+}
+
+.modal-price {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 15px 0;
+}
+
+.modal-specs {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-top: 5px;
+    color: var(--text-light);
+}
+
+.modal-specs li {
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.modal-action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.modal-action-buttons button {
+    padding: 12px 25px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.modal-add-to-cart {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.modal-add-to-cart:hover {
+    background: #1c5fd6; /* Darker blue */
+}
+
+.modal-wishlist {
+    background: var(--white);
+    color: var(--primary-color);
+}
+
+.modal-wishlist:hover {
+    background: var(--bg-light);
+}
+
+/* --- Navbar --- */
+.navbar {
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px; /* Increased vertical padding */
+    color: var(--white);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    z-index: 20;
+    position: relative;
+    top: 0;
+}
+
+.shopease-logo {
+    font-family: Arial, sans-serif;
+    font-size: 30px; /* Slightly reduced size */
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.shopease-logo .shop {
+    color: var(--white);
+}
+
+.shopease-logo .ease {
+    color: var(--secondary-color);
+    font-weight: 400;
+}
+
+.global-search-box {
+    width: 45%; /* Slightly reduced width */
+    display: flex;
+    align-items: center;
+    background: var(--white);
+    border-radius: 25px; /* More rounded */
+    overflow: hidden;
+    border: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.global-search-box:focus-within {
+    border-color: var(--secondary-color);
+}
+
+.global-search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 12px 15px; /* Increased padding */
+    font-size: 15px;
+    background: transparent;
+}
+
+.global-search-box button {
+    background: var(--secondary-color);
+    color: var(--text-dark);
+    border: none;
+    padding: 12px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.global-search-box button:hover {
+    background: var(--white);
+    color: var(--primary-color);
+}
+
+
+.right-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Increased gap */
+}
+
+.right-menu a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s;
+}
+
+.right-menu a:hover {
+    color: var(--secondary-color);
+}
+
+.notification-badge {
+    background: red;
+    color: var(--white);
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-left: -5px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    margin-top: 10px;
+    right: 0; /* Align dropdown to the right */
+    left: auto;
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    min-width: 180px; /* Adjusted min-width */
+    z-index: 10;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    color: var(--text-dark);
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.dropdown-content a:hover {
+    background: var(--bg-light);
+    color: var(--primary-color);
+}
+
+.categories {
+    background: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px; /* Reduced gap for more brands */
+    padding: 15px 0;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+}
+
+.categories>.dropdown a {
+    color: var(--text-dark);
+    font-weight: 600;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.categories>.dropdown a:hover,
+.categories>.dropdown a:focus {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+/* Specific styling for the brands dropdown content, keeping it aligned under the link */
+.categories .dropdown-content {
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 120px;
+}
+
+/* --- Banner --- */
+.banner {
+    height: 400px; /* Reduced height for a cleaner look */
+    background: url("") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: var(--white);
+    text-align: center;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Slightly darker overlay */
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+}
+
+.banner-content h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.banner-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.banner-content button {
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 30px; /* Fully rounded */
+    background: var(--secondary-color);
+    color: var(--text-dark);
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.banner-content button:hover {
+    background: var(--white);
+    color: var(--primary-color);
+}
+
+/* --- Filter Area --- */
+.filter-area {
+    background: #2874f0; /* Changed to white */
+    padding: 12px 50px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    gap: 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.filter-btn, .sort-dropdown {
+    background: #ffe11b; /* Light background for buttons */
+    color: var(--text-dark);
+    font-weight: 500;
+    border: 1px solid var(--border-light);
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.filter-btn:hover, .sort-dropdown:hover {
+    background: white;
+    color: #2874f0;
+    border-color: var(--primary-color);
+}
+
+.search-box {
+    /* Style moved to the .search-box below .global-search-box */
+}
+
+/* New search box style in filter area */
+.filter-area .search-box {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    background: var(--bg-light);
+    border-radius: 20px;
+    overflow: hidden;
+    width: 100%;
+    border: 1px solid var(--border-light);
+    transition: border-color 0.2s;
+}
+
+.filter-area .search-box:focus-within {
+    border-color: var(--primary-color);
+    background: var(--white);
+}
+
+.filter-area .search-box input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    padding: 8px 15px;
+    font-size: 15px;
+    background: transparent;
+}
+
+.filter-area .search-box button {
+    background: #ffe11b;
+    color: #2874f0;
+    border: none;
+    padding: 8px 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background 0.3s;
+    border-radius: 0 20px 20px 0;
+    height: 100%;
+}
+
+.filter-area .search-box button:hover {
+    background: white;
+}
+
+
+/* --- Products Grid & Card --- */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Increased min-width */
+    gap: 30px;
+    padding: 40px 50px;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Stronger shadow */
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.35s ease-out, box-shadow 0.35s ease-out;
+    position: relative; /* For the Quick View button */
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    margin: 10px 0 5px;
+    color: var(--primary-color);
+}
+
+.rating i {
+    color: var(--secondary-color); /* Star color */
+}
+
+.price-wishlist {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--text-dark);
+}
+
+.action-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.add-to-cart-btn {
+    padding: 8px 15px;
+    background: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.wishlist-icon {
+    color: var(--text-light);
+    font-size: 22px;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.wishlist-icon:hover {
+    color: red;
+    transform: scale(1.1);
+}
+
+/* --- Footer --- */
+.footer {
+    background: #172337; /* Dark blue/grey background */
+    color: #e0e0e0;
+    padding: 40px 50px 20px;
+    border-top: 4px solid var(--primary-color);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-section h4 {
+    color: var(--white);
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.footer-section a,
+.footer-section p {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #b0b0b0;
+    transition: color 0.2s;
+}
+
+.footer-section a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid #3c4a5f;
+    font-size: 13px;
+    color: #b0b0b0;
+}
+
+
+/* --- Media Queries --- */
+
+@media (max-width: 992px) {
+    .global-search-box {
+        width: 40%;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+        position: static;
+    }
+
+    .shopease-logo {
+        font-size: 28px;
+    }
+
+    .global-search-box {
+        width: 100%;
+        order: 3; /* Push search box to the bottom on mobile */
+    }
+
+    .right-menu {
+        justify-content: space-between;
+        width: 100%;
+        order: 2;
+    }
+
+    .categories {
+        gap: 15px;
+        padding: 10px 5px;
+    }
+
+    .filter-area {
+        padding: 12px 20px;
+        top: 0;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .filter-area .search-box {
+        order: 4; /* Move search box to its own line */
+        flex-basis: 100%;
+    }
+
+    .filter-btn {
+        order: 1;
+        flex-grow: 1;
+    }
+
+    .sort-dropdown {
+        order: 2;
+        flex-grow: 1;
+    }
+
+    .filter-text { /* Hide text on smaller screens */
+        display: inline;
+    }
+
+    .product-grid {
+        padding: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+    /* Modal Mobile Optimization */
+    .modal-content-box {
+        width: 95%;
+        margin: 20px 0;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .modal-details-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .modal-image img {
+        height: 200px;
+    }
+
+    .modal-product-info h2 {
+        font-size: 24px;
+    }
+
+    .modal-action-buttons {
+        flex-direction: column;
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

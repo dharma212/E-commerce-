@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout Page UI</title>
+    <link rel="stylesheet" href="order2.css">
+    <!-- <link rel="stylesheet" href="product-view.css"> -->
+</head>
+
+<body>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a class="shopease-logo" href="#"><span class="shop">Shop</span><span class="ease">Ease</span></a>
+
+        <div class="global-search-box" role="search">
+            <input type="search" placeholder="Search laptops, brands, and more" aria-label="Search products">
+            <button aria-label="Search">Search</button>
+        </div>
+
+        <div class="right-menu">
+            <div class="dropdown">
+                <a href="#" aria-haspopup="true"><i class="fa-solid fa-user"></i> Account ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Account menu">
+                    <a href="my-profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+                    <a href="#"><i class="fa-solid fa-box"></i>Orders</a>
+                    <a href="#"><i class="fa-solid fa-heart"></i>Wishlist</a>
+                    <a href="#"><i class="fa-solid fa-bell"></i>Notifications</a>
+                    <a href="contacts.html"><i class="fa-solid fa-phone"></i>Contacts Us</a>
+                    <a href="#" style="color:red"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+                </div>
+            </div>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i> Cart <span class="notification-badge">3</span></a>
+        </div>
+    </nav>
+
+    <div class="categories" role="tablist" aria-label="Brands">
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Dell ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Inspiron</a>
+                <a href="#">XPS</a>
+                <a href="#">Latitude</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">HP ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Pavilion</a>
+                <a href="#">Envy</a>
+                <a href="#">Spectre</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Asus ▾</a>
+            <div class="dropdown-content">
+                <a href="#">VivoBook</a>
+                <a href="#">ZenBook</a>
+                <a href="#">ROG</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Lenovo ▾</a>
+            <div class="dropdown-content">
+                <a href="#">IdeaPad</a>
+                <a href="#">ThinkPad</a>
+                <a href="#">Legion</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Apple ▾</a>
+            <div class="dropdown-content">
+                <a href="#">MacBook</a>
+                <a href="#">MacBook Pro</a>
+                <a href="#">Mac mini</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- LEFT SECTION -->
+        <div class="left-section">
+
+            <div class="section-box">
+                <div class="section-title">
+                    <span>1 &nbsp; LOGIN ✔</span>
+                    <span class="change-btn">CHANGE</span>
+                </div>
+                <p>+91 9876543210</p>
+            </div>
+
+            <div class="section-box">
+                <div class="section-title">
+                    <span>2 &nbsp; DELIVERY ADDRESS</span>
+                    <span class="change-btn">CHANGE</span>
+                </div>
+                <p><strong>Ramesh Patel</strong>
+                    <br> 21, Green Park Society,
+                    <br> Near Lake View Road,
+                    <br> Ahmedabad, Gujarat 380015
+                </p>
+            </div>
+
+            <!-- ORDER SUMMARY -->
+            <div class="section-box">
+                <div class="section-title">
+                    <span>3 &nbsp; ORDER SUMMARY</span>
+                </div>
+
+                <div class="order-item">
+                    <img src="assets/image/dell/dell1.jpg" alt="Product">
+
+                    <div class="Price-box">
+                        <h4>DELL 15 Intel Core i3 13th Gen 1305U (16GB / 512GB SSD / Win 11)</h4>
+                        <h3>₹37,990 <span class="old-price">₹54,479</span>
+                            <span class="off-tag">30% off</span>
+                        </h3>
+
+                        <!-- Quantity + REMOVE moved here -->
+                        <div class="qty-box">
+                            <button>-</button>
+                            <span>1</span>
+                            <button>+</button>
+                        </div>
+                        <span class="remove-btn">REMOVE</span>
+                    </div>
+                </div>
+
+                <div class="continue">
+                    <a href="payment.html">
+                        <button class="btn-continue">
+                            PLACE ORDER
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT SECTION -->
+        <div class="right-section">
+
+            <h3>PRICE DETAILS</h3>
+            <div class="price-box">
+                <div class="row">
+                    <span>Price (1 item)</span>
+                    <span>₹37,990</span>
+                </div>
+
+                <div class="row">
+                    <span>Protect Promise Fee</span>
+                    <span>₹69</span>
+                </div>
+
+                <hr>
+
+                <div class="row total-payable">
+                    <span>Total Payable</span>
+                    <span>₹38,059</span>
+                </div>
+
+                <p style="color:green; margin-top:10px;">
+                    Your total savings on this order: ₹16,489
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>ABOUT</h4>
+                <a href="contacts.html">Contact Us</a><a href="#">About Us</a><a href="#">Careers</a>
+            </div>
+            <div class="footer-section">
+                <h4>HELP</h4>
+                <a href="#">Payments</a><a href="#">Shipping</a><a href="#">Returns</a>
+            </div>
+            <div class="footer-section">
+                <h4>CONSUMER POLICY</h4>
+                <a href="#">Terms Of Use</a><a href="#">Security</a><a href="#">Privacy</a>
+            </div>
+            <div class="footer-section">
+                <h4>MAIL US</h4>
+                <p style="font-size:14px">ShopEase Private Limited,</p>
+                <p style="font-size:14px">Bengaluru, 560103, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2025 ShopEase Private Limited. All Rights Reserved.</div>
+    </footer>
+
+</body>
+
+</html>

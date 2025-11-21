@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopEase - Laptop Store</title>
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="stylesheet" href="assets/css/my-profile.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;400;500;600;700&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a class="shopease-logo" href="#"><span class="shop">Shop</span><span class="ease">Ease</span></a>
+
+        <div class="global-search-box" role="search">
+            <input type="search" placeholder="Search laptops, brands, and more" aria-label="Search products">
+            <button aria-label="Search">Search</button>
+        </div>
+
+        <div class="right-menu">
+            <div class="dropdown">
+                <a href="#" aria-haspopup="true"><i class="fa-solid fa-user"></i> Account ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Account menu">
+                    <a href="my-profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+                    <a href="#"><i class="fa-solid fa-box"></i>Orders</a>
+                    <a href="#"><i class="fa-solid fa-heart"></i>Wishlist</a>
+                    <a href="#"><i class="fa-solid fa-bell"></i>Notifications</a>
+                    <a href="contacts.html"><i class="fa-solid fa-phone"></i>Contacts Us</a>
+                    <a href="#" style="color:red"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+                </div>
+            </div>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i> Cart <span class="notification-badge">3</span></a>
+        </div>
+    </nav>
+
+    <div class="categories" role="tablist" aria-label="Brands">
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Dell ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Inspiron</a>
+                <a href="#">XPS</a>
+                <a href="#">Latitude</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">HP ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Pavilion</a>
+                <a href="#">Envy</a>
+                <a href="#">Spectre</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Asus ▾</a>
+            <div class="dropdown-content">
+                <a href="#">VivoBook</a>
+                <a href="#">ZenBook</a>
+                <a href="#">ROG</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Lenovo ▾</a>
+            <div class="dropdown-content">
+                <a href="#">IdeaPad</a>
+                <a href="#">ThinkPad</a>
+                <a href="#">Legion</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Apple ▾</a>
+            <div class="dropdown-content">
+                <a href="#">MacBook</a>
+                <a href="#">MacBook Pro</a>
+                <a href="#">Mac mini</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="banner" role="banner">
+        <div class="banner-content">
+            <h1>Welcome to ShopEase</h1>
+            <p>Find the best laptops at unbeatable prices!</p>
+            <button>Shop Now</button>
+        </div>
+    </section>
+
+    <section class="filter-area" aria-label="Filters">
+
+        <div class="filter-dropdown">
+            <button class="filter-btn" aria-haspopup="true" aria-expanded="false" id="filterButton">
+                <i class="fa-solid fa-sliders"></i> <span class="filter-text"> Filter</span> ▾
+            </button>
+            <div class="filter-menu" role="menu" aria-labelledby="filterButton">
+                <h4>Processor Type</h4>
+                <button role="menuitem">Intel Core i3</button>
+                <button role="menuitem">Intel Core i5</button>
+                <button role="menuitem">AMD Ryzen 5</button>
+
+                <h4>RAM Size</h4>
+                <button role="menuitem">4 GB</button>
+                <button role="menuitem">8 GB</button>
+                <button role="menuitem">16 GB +</button>
+
+                <hr style="border-color: #e0e0e0; margin: 10px 0;">
+
+                <button class="apply-filter-btn" role="menuitem">Apply Filters</button>
+            </div>
+        </div>
+        <button class="sort-dropdown"> <i class="fa-solid fa-sort"></i> Sort By ▾</button>
+        <div class="search-box" style="flex:1; display:flex; align-items:center; gap:8px">
+            <input type="search" placeholder="Search laptops, brands, and more" aria-label="Filter search">
+            <button aria-label="Search small"> <i class="fa-solid fa-magnifying-glass"></i> </button>
+        </div>
+    </section>
+    <main>
+        <div class="product-grid" id="product-grid-section" aria-live="polite">
+            <article class="product-card" aria-label="Dell Inspiron 15 product">
+                <img src="assets/image/dell/Dell.jpg" alt="Dell Inspiron 15">
+                <h3>Dell Inspiron 15</h3>
+                <div class="price-box">
+                    <span class="old-price">₹54,479</span>
+                    <span class="new-price">₹37,990</span>
+                    <span class="discount" style="color:green; font-weight:600;">30% off</span>
+                </div>
+                <div class="price-wishlist">
+                    <div class="action-row">
+                        <button class="add-to-cart-btn"><a href="product-view.html">View Product</a></button>
+                        <i class="fa-solid fa-heart wishlist-icon" title="Add to wishlist" role="button"
+                            tabindex="0"></i>
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="product-card" aria-label="HP Pavilion 14 product">
+                <img src="https://img.freepik.com/premium-photo/laptop-display_862335-23695.jpg" alt="HP Pavilion 14">
+                <h3>HP Pavilion 14</h3>
+                <div class="price-box">
+                    <span class="old-price">₹55,490</span>
+                    <span class="new-price">₹48,490</span>
+                    <span class="discount" style="color:green; font-weight:600;">12% off</span>
+                </div>
+
+                <div class="price-wishlist">
+                    <div class="action-row">
+                        <button class="add-to-cart-btn">
+                            <a href="#">View Product</a>
+                        </button>
+                        <i class="fa-solid fa-heart wishlist-icon" title="Add to wishlist" role="button"
+                            tabindex="0"></i>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" aria-label="Asus VivoBook 15 product">
+                <img src="https://img.freepik.com/premium-photo/laptop-display_862335-23695.jpg" alt="Asus VivoBook 15">
+                <h3>Asus VivoBook 15</h3>
+                <div class="price-box">
+                    <span class="old-price">₹85,990</span>
+                    <span class="new-price">₹62,990</span>
+                    <span class="discount" style="color:green; font-weight:600;">26% off</span>
+                </div>
+                <div class="price-wishlist">
+                    <div class="action-row">
+                        <button class="add-to-cart-btn"><a href="#">View Product</a></button>
+                        <i class="fa-solid fa-heart wishlist-icon" title="Add to wishlist" role="button"
+                            tabindex="0"></i>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" aria-label="Lenovo IdeaPad 3 product">
+                <img src="https://img.freepik.com/premium-photo/black-color-laptop-white-background_614679-7919.jpg"
+                    alt="Lenovo IdeaPad 3">
+                <h3>Lenovo IdeaPad 3</h3>
+                <div class="price-box">
+                    <span class="old-price">₹56,590</span>
+                    <span class="new-price">₹40,099</span>
+                    <span class="discount" style="color:green; font-weight:600;">29% off</span>
+                </div>
+                <div class="price-wishlist">
+                    <div class="action-row">
+                        <button class="add-to-cart-btn"><a href="#">View Product</a></button>
+                        <i class="fa-solid fa-heart wishlist-icon" title="Add to wishlist" role="button"
+                            tabindex="0"></i>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" aria-label="Apple MacBook Air product">
+                <img src="https://img.freepik.com/premium-photo/laptop-display_862335-23695.jpg"
+                    alt="Apple MacBook Air">
+                <h3>Apple MacBook Air</h3>
+                <div class="price-box">
+                    <span class="old-price">₹85,900</span>
+                    <span class="new-price">₹66,990</span>
+                    <span class="discount" style="color:green; font-weight:600;">22% off</span>
+                </div>
+                <div class="price-wishlist">
+                    <div class="action-row">
+                        <button class="add-to-cart-btn"><a href="#">View Product</a></button>
+                        <i class="fa-solid fa-heart wishlist-icon" title="Add to wishlist" role="button"
+                            tabindex="0"></i>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" aria-label="Microsoft Surface Laptop Go product">
+                <img src="https://img.freepik.com/premium-photo/black-color-laptop-white-background_614679-7919.jpg"
+                    alt="Microsoft Surface Laptop Go">
+                <h3>Microsoft Laptop Go</h3>
+                <div class="price-box">
+                    <span class="old-price">₹80,999</span>
+                    <span class="new-price">₹77,799</span>
+                    <span class="discount" style="color:green; font-weight:600;">3% off</span>
+                </div>
+                <div class="price-wishlist">
+                    <div class="action-row">
+                        <button class="add-to-cart-btn"><a href="#">View Product</a></button>
+                        <i class="fa-solid fa-heart wishlist-icon" title="Add to wishlist" role="button"
+                            tabindex="0"></i>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" aria-label="Acer Aspire 5 product">
+                <img src="https://img.freepik.com/premium-photo/laptop-display_862335-23695.jpg" alt="Acer Aspire 5">
+                <h3>Acer Aspire 5</h3>
+                <div class="price-box">
+                    <span class="old-price">₹49,999</span>
+                    <span class="new-price">₹49,890</span>
+                    <span class="discount" style="color:green; font-weight:600;">Bank Offer</span>
+                </div>
+                <div class="price-wishlist">
+                    <div class="action-row">
+                        <button class="add-to-cart-btn"><a href="#">View Product</a></button>
+                        <i class="fa-solid fa-heart wishlist-icon" title="Add to wishlist" role="button"
+                            tabindex="0"></i>
+                    </div>
+                </div>
+            </article>
+
+
+        </div>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>ABOUT</h4>
+                <a href="contacts.html">Contact Us</a><a href="#">About Us</a><a href="#">Careers</a>
+            </div>
+            <div class="footer-section">
+                <h4>HELP</h4>
+                <a href="#">Payments</a><a href="#">Shipping</a><a href="#">Returns</a>
+            </div>
+            <div class="footer-section">
+                <h4>CONSUMER POLICY</h4>
+                <a href="#">Terms Of Use</a><a href="#">Security</a><a href="#">Privacy</a>
+            </div>
+            <div class="footer-section">
+                <h4>MAIL US</h4>
+                <p style="font-size:14px">ShopEase Private Limited,</p>
+                <p style="font-size:14px">Bengaluru, 560103, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2025 ShopEase Private Limited. All Rights Reserved.</div>
+    </footer>
+</body>
+
+</html>

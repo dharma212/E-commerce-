@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Style E-commerce</title>
+    <link rel="stylesheet" href="contacts.css" />
+</head>
+
+<body>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a class="shopease-logo" href="#"><span class="shop">Shop</span><span class="ease">Ease</span></a>
+
+        <div class="global-search-box" role="search">
+            <input type="search" placeholder="Search laptops, brands, and more" aria-label="Search products">
+            <button aria-label="Search">Search</button>
+        </div>
+
+        <div class="right-menu">
+            <div class="dropdown">
+                <a href="#" aria-haspopup="true"><i class="fa-solid fa-user"></i> Account ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Account menu">
+                    <a href="my-profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+                    <a href="#"><i class="fa-solid fa-box"></i>Orders</a>
+                    <a href="#"><i class="fa-solid fa-heart"></i>Wishlist</a>
+                    <a href="#"><i class="fa-solid fa-bell"></i>Notifications</a>
+                    <a href="contacts.html"><i class="fa-solid fa-phone"></i>Contacts Us</a>
+                    <a href="#" style="color:red"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+                </div>
+            </div>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i> Cart <span class="notification-badge">3</span></a>
+        </div>
+    </nav>
+
+    <div class="categories" role="tablist" aria-label="Brands">
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Dell ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Inspiron</a>
+                <a href="#">XPS</a>
+                <a href="#">Latitude</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">HP ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Pavilion</a>
+                <a href="#">Envy</a>
+                <a href="#">Spectre</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Asus ▾</a>
+            <div class="dropdown-content">
+                <a href="#">VivoBook</a>
+                <a href="#">ZenBook</a>
+                <a href="#">ROG</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Lenovo ▾</a>
+            <div class="dropdown-content">
+                <a href="#">IdeaPad</a>
+                <a href="#">ThinkPad</a>
+                <a href="#">Legion</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a class="brand" href="#" tabindex="0">Apple ▾</a>
+            <div class="dropdown-content">
+                <a href="#">MacBook</a>
+                <a href="#">MacBook Pro</a>
+                <a href="#">Mac mini</a>
+            </div>
+        </div>
+    </div>
+    <div class="contact-us-container">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you! Please fill out the form below or reach out to us using the contact details
+            provided.</p>
+
+
+        <form class="contact-form">
+            <h2>Send us a Message</h2>
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Subject of your message" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="contact-details">
+            <div class="detail-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>Our Office</h3>
+                <p>ShopEase Private Limited,</p>
+                <p>Bengaluru, 560103, India</p>
+            </div>
+            <div class="detail-item">
+                <i class="fa-solid fa-phone"></i>
+                <h3>Phone Number</h3>
+                <p>+91 98765 43210</p>
+                <p>Mon - Fri, 9 AM - 6 PM</p>
+            </div>
+            <div class="detail-item">
+                <i class="fa-solid fa-envelope"></i>
+                <h3>Email Address</h3>
+                <p>support@shopease.com</p>
+                <p>We typically respond within 24 hours</p>
+            </div>
+        </div>
+    </div>
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>ABOUT</h4>
+                <a href="contacts.html">Contact Us</a><a href="#">About Us</a><a href="#">Careers</a>
+            </div>
+            <div class="footer-section">
+                <h4>HELP</h4>
+                <a href="#">Payments</a><a href="#">Shipping</a><a href="#">Returns</a>
+            </div>
+            <div class="footer-section">
+                <h4>CONSUMER POLICY</h4>
+                <a href="#">Terms Of Use</a><a href="#">Security</a><a href="#">Privacy</a>
+            </div>
+            <div class="footer-section">
+                <h4>MAIL US</h4>
+                <p style="font-size:14px">ShopEase Private Limited,</p>
+                <p style="font-size:14px">Bengaluru, 560103, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2025 ShopEase Private Limited. All Rights Reserved.</div>
+    </footer>
+</body>
+
+</html>
