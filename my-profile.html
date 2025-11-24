@@ -6,37 +6,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Profile - ShopEase</title>
     <link rel="stylesheet" href="assets/css/my-profile.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link rel="stylesheet" href="contacts.css" />
+    <link href="assets/css/bootstrap-icon/all.css" rel="stylesheet" />
+    <link href="assets/css/font.css" rel="stylesheet" />
 </head>
 
 <body>
-    <div class="navbar">
-        <div class="logo">ShopEase</div>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a class="shopease-logo" href="index.html"><span class="shop">Shop</span><span class="ease">Ease</span></a>
 
-        <div class="search-box">
-            <input type="text" placeholder="Search for products, brands and more...">
-            <button><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+        <div class="global-search-box" role="search">
+            <input type="search" placeholder="Search laptops, brands, and more" aria-label="Search products">
+            <button aria-label="Search">Search</button>
         </div>
 
         <div class="right-menu">
             <div class="dropdown">
-                <a href="#"><i class="fa-solid fa-user"></i> Account ▾</a>
-                <div class="dropdown-content">
-                    <a href="my-profile.html"><i class="fa-solid fa-user"></i> My Profile</a>
-                    <a href="#"><i class="fa-solid fa-box"></i> Orders</a>
-                    <a href="#"><i class="fa-solid fa-heart"></i> Wishlist</a>
-                    <a href="#"><i class="fa-solid fa-tag"></i> Coupons</a>
-                    <a href="#"><i class="fa-solid fa-gift"></i> Gift Cards</a>
-                    <a href="#"><i class="fa-solid fa-bell"></i> Notifications</a>
-                    <a href="#"><i class="fa-solid fa-right-from-bracket logout"></i> Logout</a>
+                <a href="#" aria-haspopup="true"><i class="fa-solid fa-user"></i> Account ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Account menu">
+                    <a href="my-profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+                    <a href="#"><i class="fa-solid fa-box"></i>Orders</a>
+                    <a href="#"><i class="fa-solid fa-heart"></i>Wishlist</a>
+                    <a href="#"><i class="fa-solid fa-bell"></i>Notifications</a>
+                    <a href="contacts.html"><i class="fa-solid fa-phone"></i>Contacts Us</a>
+                    <a href="#" style="color:red"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
                 </div>
             </div>
-            <a href="#"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <a href="add-cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart <span
+                    class="notification-badge">1</span></a>
         </div>
-    </div>
-
+    </nav>
     <div class="container">
         <input type="radio" name="profile-tab" id="tab-profile" checked>
         <input type="radio" name="profile-tab" id="tab-addresses">

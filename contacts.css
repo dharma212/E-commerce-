@@ -128,7 +128,7 @@ body {
     display: none;
     position: absolute;
     top: 100%;
-    margin-top: -12px;
+    margin-top: -5px;
     right: 0;
     left: auto;
     background: var(--white);

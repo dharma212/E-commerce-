@@ -7,15 +7,15 @@
     <title>Flipkart Style E-commerce</title>
     <link rel="stylesheet" href="product-view.css" />
     <!-- <link rel="stylesheet" href="assets/css/index.css"> -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet" />
+    <link href="assets/css/bootstrap-icon/all.css" rel="stylesheet" />
+    <link href="assets/css/font.css" rel="stylesheet" />
+
 </head>
 
 <body>
 
     <nav class="navbar">
-        <a class="shopease-logo" href="#"><span class="shop">Shop</span><span class="ease">Ease</span></a>
+        <a class="shopease-logo" href="index.html"><span class="shop">Shop</span><span class="ease">Ease</span></a>
 
         <div class="global-search-box">
             <input type="search" placeholder="Search laptops, brands, and more">
@@ -30,10 +30,12 @@
                     <a href="#"><i class="fa-solid fa-box"></i>Orders</a>
                     <a href="#"><i class="fa-solid fa-heart"></i>Wishlist</a>
                     <a href="#"><i class="fa-solid fa-bell"></i>Notifications</a>
+                    <a href="contacts.html"><i class="fa-solid fa-phone"></i>Contacts Us</a>
                     <a href="#" style="color:red"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
                 </div>
             </div>
-            <a href="#"><i class="fa-solid fa-cart-shopping"></i> Cart <span class="notification-badge">3</span></a>
+            <a href="add-cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart <span
+                    class="notification-badge">1</span></a>
         </div>
     </nav>
 
@@ -100,11 +102,21 @@
 
             <div class="main-img">
                 <img src="assets/image/dell/dell1.jpg" alt="Laptop Image">
+
+                <!-- Wishlist Button -->
+                <div class="wishlist-btn">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
             </div>
 
+
             <div class="buttons" style="margin-top:40px;">
-                <button class="btn-cart"><i class="fa-solid fa-cart-shopping"></i> ADD TO CART</button>
-                <a href="order.html">
+                <a class="add-cart" href="add-cart.html">
+                    <button class="btn-cart">
+                        <i class="fa-solid fa-cart-shopping"></i> ADD TO CART
+                    </button>
+                </a>
+                <a class="btn-buy-now" href="order.html">
                     <button class="btn-buy">
                         <i class="fa-solid fa-bag-shopping"></i> BUY NOW
                     </button>
@@ -119,7 +131,7 @@
             <p class="rating">⭐ 4.2 • 383 Ratings & 29 Reviews</p>
 
             <div class="price-box">
-                <h2>₹37,990 <span>₹54,479</span>
+                <h2>₹38,089 <span>₹54,479</span>
                     <span class="off-tag">30% off</span>
                 </h2>
             </div>

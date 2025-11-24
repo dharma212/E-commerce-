@@ -7,11 +7,13 @@
     <title>Payment - ShopEase</title>
     <link rel="stylesheet" href="payment.css">
     <link rel="stylesheet" href="product-view.css">
+    <link href="assets/css/bootstrap-icon/all.css" rel="stylesheet" />
+    <link href="assets/css/font.css" rel="stylesheet" />
 </head>
 
 <body>
     <nav class="navbar" role="navigation" aria-label="Main navigation">
-        <a class="shopease-logo" href="#"><span class="shop">Shop</span><span class="ease">Ease</span></a>
+        <a class="shopease-logo" href="index.html"><span class="shop">Shop</span><span class="ease">Ease</span></a>
 
         <div class="global-search-box" role="search">
             <input type="search" placeholder="Search laptops, brands, and more" aria-label="Search products">
@@ -30,7 +32,8 @@
                     <a href="#" style="color:red"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
                 </div>
             </div>
-            <a href="#"><i class="fa-solid fa-cart-shopping"></i> Cart <span class="notification-badge">3</span></a>
+            <a href="add-cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart <span
+                    class="notification-badge">1</span></a>
         </div>
     </nav>
 
@@ -104,7 +107,7 @@
                     <input type="radio" name="payment" id="cod" required>
                     <label for="cod">Cash on Delivery</label>
                 </label>
-                <a href="last-step.html">
+                <a class="btn-con" href="last-step.html">
                     <button class="pay-now">
                         Continue to Payment
                     </button>

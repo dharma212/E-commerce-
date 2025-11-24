@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Cart</title>
+    <link rel="stylesheet" href="add-cart.css">
+    <link href="assets/css/bootstrap-icon/all.css" rel="stylesheet" />
+    <link href="assets/css/font.css" rel="stylesheet" />
+</head>
+
+<body>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a class="shopease-logo" href="index.html"><span class="shop">Shop</span><span class="ease">Ease</span></a>
+
+        <div class="global-search-box" role="search">
+            <input type="search" placeholder="Search laptops, brands, and more" aria-label="Search products">
+            <button aria-label="Search">Search</button>
+        </div>
+
+        <div class="right-menu">
+            <div class="dropdown">
+                <a href="#"><i class="fa-solid fa-user"></i>Account ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Account menu">
+                    <a href="my-profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+                    <a href="#"><i class="fa-solid fa-box"></i>Orders</a>
+                    <a href="#"><i class="fa-solid fa-heart"></i>Wishlist</a>
+                    <a href="#"><i class="fa-solid fa-bell"></i>Notifications</a>
+                    <a href="contacts.html"><i class="fa-solid fa-phone"></i>Contacts Us</a>
+                    <a href="#" style="color:red"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="left">
+
+            <h2>Shop Ease</h2>
+
+            <div class="delivery-box">
+                <span class="del-title">Deliver to:</span>
+                <span class="del-name">Ramesh Patel</span>
+                <span class="del-address">21, Green Park Society, Near Lake View Road, Ahmedabad, Gujarat 380015</span>
+            </div>
+
+            <div class="product">
+                <img src="assets/image/dell/dell1.jpg" class="p-img" alt="Product">
+                <div class="p-details">
+                    <h3>DELL 15 Intel Core i3 13th Gen 1305U (16GB / 512GB SSD / Win 11)</h3>
+                    <!-- <p class="seller">Seller: VrajEnterprise46</p> -->
+                    <p class="price">₹38,089 <span class="cut">₹54,479 </span> <span class="off">30% Off</span></p>
+                    <div class="p-actions">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                    <div class="extra-links">
+                        <button class="link-btn">SAVE FOR LATER</button>
+                        <button class="link-btn">REMOVE</button>
+                    </div>
+                </div>
+            </div>
+            <a class="place-btn" href="order.html">
+                <button class="place-order">        
+                    PLACE ORDER
+                </button>
+            </a>
+
+        </div>
+
+        <div class="right">
+            <h3>PRICE DETAILS</h3>
+            <div class="details-row"><span>Price (1 item)</span><span>₹54,479</span></div>
+            <div class="details-row"><span>Discount</span><span class="green">- ₹16,489</span></div>
+            <div class="details-row"><span>Platform Fee</span><span>₹99</span></div>
+            <hr>
+            <div class="details-row total"><span>Total Amount</span><span>₹38,089</span></div>
+            <p class="save">You will save ₹16,390 on this order</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

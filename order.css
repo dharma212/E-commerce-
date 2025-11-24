@@ -134,3 +134,20 @@ body {
     border-radius: 6px;
     cursor: pointer;
 }
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+
+.discount-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+
+.discount-row span:last-child {
+    color: green;
+    font-weight: bold;
+}

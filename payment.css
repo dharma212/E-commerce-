@@ -88,13 +88,15 @@ body {
     font-weight: bold;
     color: #2874f0;
 }
-
+.btn-con {
+    width: 0px;
+}
 /* Pay Button */
 .pay-now {
     margin-top: 20px;
     padding: 14px;
     width: 35%;
-    background: #fb641b;
+    /* background: orangered; */
     color: white;
     font-size: 17px;
     font-weight: bold;
@@ -102,7 +104,7 @@ body {
     border-radius: 6px;
     cursor: pointer;
     transition: 0.25s ease;
-    margin-left: 200px;
+    margin-left: 140px;
 }
 
 .pay-now:hover {
